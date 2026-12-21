@@ -1,21 +1,21 @@
-# Gear Checklist 1.0
+# Gear Checklist 1.1
 
 **WoW Forever • Windows x64 • Created by karda**
 
 Plan a dungeon run, compare upgrades and track what each character still needs. Gear Checklist includes 30 builds across nine classes, each with Pre-Raid and T1 gear.
 
-[Download Windows 1.0](https://github.com/zuhstyy/Gear-Checklist/releases/download/v1.0/Gear-Checklist-v1.0-Windows-x64.zip) | [Printable gear lists](All-Spec-Gear-Lists.html) · [Release notes](CHANGELOG.md)
+[Download the Windows installer](https://github.com/zuhstyy/Gear-Checklist/releases/download/v1.1/Gear-Checklist-1.1-Setup.exe) · [Release notes](CHANGELOG.md)
 
 ![Gear Checklist with the class and spec menus, equipped model, targets and item comparison](preview.png)
 
 ## Get started
 
-1. Download **Gear-Checklist-v1.0-Windows-x64.zip** from Releases and extract the entire folder. Keep the DLLs next to **Gear Checklist.exe**.
-2. Close any older copy, then open **Gear Checklist.exe**. This unsigned build requires .NET Framework 4.8 and [Microsoft Edge WebView2 Runtime](https://developer.microsoft.com/microsoft-edge/webview2/).
+1. Close older copies and run **Gear-Checklist-1.1-Setup.exe** once. Use Windows 10 or 11 x64 with .NET Framework 4.8. WebView2 setup needs internet access if the runtime is missing. Windows may warn because Setup has no trusted publisher signature. Keep your security settings enabled.
+2. Open Gear Checklist from Start. Your existing 1.0 profiles are available automatically. Version 1.0 requires this one-time installation.
 3. Choose **+ Character**, then select **Class** and **Spec**. Each character remembers the last spec you selected for each class.
 4. Pick **Pre-Raid** or **T1**. Tick items you own. To share a run, select a location and choose **Share farm list**. Copy the result into guild chat or Discord.
 
-Use the in-app FAQ for quest steps, gear imports, 3D previews and backups. To use the printable lists, download the HTML file and open it in your browser.
+Use the in-app FAQ for quest steps, gear imports, 3D previews and backups. Select **Compare tiers** to see and print both lists for your current build.
 
 ## Included builds
 
@@ -41,6 +41,12 @@ The checklist works offline. The 3D preview needs WebGL and internet access. It 
 
 Open **Import & backup**. Use the supplied macro in WoW or paste a character name followed by item IDs separated by spaces. Choose **Import gear**. The desktop preview works without opening WoW.
 
+## Automatic updates
+
+When a build is selected, the app requests its public WOWTBC.GG guide if no recent cached copy exists. Both tiers refresh together. The active build is checked every six hours while the app runs. Wrong-spec and incomplete responses are rejected. New items may lack 3D or quest data until an app release. Manual imports take priority for the session. ONEFORALL remains a bundled reference.
+
+GitHub supplies app updates. The app checks a signed manifest and installer hash before staging a newer release for installation on exit. Use **Updates** to pause automatic checks and installation or check manually. These requests reveal the requested build to WOWTBC and your network address to the hosts. No account or profile upload is required.
+
 ## Data and limitations
 
 The December 20, 2026 snapshot uses [WOWTBC.GG](https://wowtbc.gg/warcraftforever/bis-list/) and [ONEFORALL 6.19.1](https://www.curseforge.com/wow/addons/oneforall-forever/files/10467548), which derives its rankings from WOWTBC. Quest prerequisites come from ONEFORALL's QuestieDB Forever records. Some alternatives lack complete quest or source details.
@@ -50,3 +56,4 @@ The preview uses [Wowhead's Forever viewer](https://www.wowhead.com/forever/dres
 ## Report an issue
 
 Include the app version, class, spec, phase, race, gender and steps to reproduce. For a gear issue, include the item name or ID. Remove character names and other private details from screenshots. Do not post your save or backup file.
+
