@@ -37,9 +37,9 @@ The app saves profiles on your PC under `%LOCALAPPDATA%\GuildKit` for compatibil
 
 The checklist works offline. The 3D preview needs WebGL and internet access. It requests the viewer and models from wow.zamimg.com and jQuery from code.jquery.com. Appearance requests identify the models and gear being loaded. Character names and checklist progress stay on your PC unless you choose to share them.
 
-## Optional WoW addon
+## Import equipped gear
 
-Copy the included GearChecklistPreview folder to your Forever client's Interface\AddOns directory. Enable it and type `/gkit export` to copy your equipped items. Paste the result into **Import & backup**. The desktop preview works without WoW. The optional addon has been tested with simulated game APIs only.
+Open **Import & backup**. Use the supplied macro in WoW or paste a character name followed by item IDs separated by spaces. Choose **Import gear**. The desktop preview works without opening WoW.
 
 ## Data and limitations
 
