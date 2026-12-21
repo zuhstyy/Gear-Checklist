@@ -1,4 +1,4 @@
-# Gear Checklist 1.0
+# Gear Checklist 1.1
 
 **WoW Forever • Windows x64 • Created by karda**
 
