@@ -1,12 +1,11 @@
-# Gear Checklist 1.0
+# Gear Checklist 1.1
 
-- Choose one of nine classes, then swap between that class’s specs. The app remembers the last choice per class and character.
-- Compare 30 builds across 60 Pre-Raid and T1 lists with 994 recommended slots and 1,801 distinct items including alternatives.
-- Try on a two-handed weapon to automatically hide the off hand. Selecting a compatible off-hand replacement restores the original one-handed weapon.
-- Browse the included printable guide with both phases side by side.
+[Download Gear-Checklist-1.1-Setup.exe](https://github.com/zuhstyy/Gear-Checklist/releases/download/v1.1/Gear-Checklist-1.1-Setup.exe) for Windows 10 or 11 x64. Close the previous copy first. Run Setup once, then use the new Start menu shortcut. Version 1.0 cannot update itself. Your existing profiles stay on this PC.
 
-## Updating
+- Setup installs for the current Windows user, creates a Start menu shortcut and offers a desktop shortcut. It checks for .NET Framework 4.8 and installs WebView2 if missing and online.
+- **Compare tiers** shows and prints the active spec’s Pre-Raid and T1 picks together.
+- **Updates** checks WOWTBC.GG for your selected build. Lists are cached for offline use. Change specs to refresh a different build. Choose **Check now** for an immediate check.
+- Automatic checks run on startup and every six hours while open. A verified newer app installs on exit. Clear **Automatic updates** to pause both background checks and installation.
+- Gear Checklist verifies a signed update manifest and the SHA-256 of the installer. The installer itself does not have a trusted Windows publisher signature. Windows may warn or block installation. Keep Windows security enabled.
 
-Back up your profiles with the current app, close it, then extract the new ZIP to a fresh folder. Open Gear Checklist.exe. The app uses the same Windows save directory as previous versions.
-
-The desktop build is unsigned. The 3D preview uses an online service.
+Only Setup is needed. Gear-Checklist-update.txt is for the app. GitHub’s source archives contain documentation.
