@@ -9,4 +9,4 @@
 
 Back up your profiles with the current app, close it, then extract the new ZIP to a fresh folder. Open Gear Checklist.exe. The app uses the same Windows save directory as previous versions.
 
-The desktop build is unsigned. The 3D preview uses an online service. The optional addon has not been tested in a live WoW session.
+The desktop build is unsigned. The 3D preview uses an online service.
