@@ -1,17 +1,16 @@
-# Gear Checklist 1.4
+# Gear Checklist 1.5
 
-[Download Setup for Windows x64](https://github.com/zuhstyy/Gear-Checklist/releases/download/v1.4/Gear-Checklist-1.4-Setup.exe)
+[Download Setup for Windows x64](https://github.com/zuhstyy/Gear-Checklist/releases/download/v1.5/Gear-Checklist-1.5-Setup.exe)
 
-## Import a Forever character
+## Track loot without another addon (beta)
 
-1. If you use ONEFORALL, log out of WoW Forever or type `/reload` to save the latest snapshot.
-2. Open Gear Checklist and select a character in the prompt or under **Import & backup**. Review the suggested build and choose a new or existing profile.
-3. Choose **Import character** or **Update profile**. Equipped items and bags are included by default. Bank snapshots are optional and can be stale.
+1. Select the same character in Gear Checklist and WoW Forever.
+2. If chat logging is off, type `/chatlog` in WoW. Check the confirmation in chat. This setting also records whispers and other chat on disk.
+3. Choose **Track loot → Start tracking** before looting. Leave Gear Checklist open. For custom installations, choose `_forever_\Logs\WoWChatLog.txt`.
+4. Stop tracking before switching characters in WoW. The app cannot tell who is playing from a personal loot line alone. Switching checklist profiles or closing the app stops the tracker. Use `/chatlog` again in WoW to turn game logging off.
 
-Linked profiles add newly recognized items after the game writes a newer snapshot. The app checks local saves once a minute while open. Existing checks are retained. Use **Stop syncing** to unlink a character. Profiles and source files stay on your PC. Automatic detection reads account-wide `OneForAll.lua` files under common local WoW Forever installation folders. If needed, choose your file manually.
+Tracking starts at the end of the log. Only new English personal loot messages with recognizable gear links or unique bracketed item names count. Gear Checklist checks every second, but WoW can delay writing messages. Local processing only. No log upload. Tested with simulated lines, not a live loot drop. ONEFORALL sync remains available as a fallback.
 
-Without ONEFORALL, open **Import without ONEFORALL**. Run the supplied command in game and paste the result into the app. Select your build and confirm. This one-time fallback has been tested with simulated WoW APIs.
+## Updating
 
-**Updating from 1.3** — Choose **Updates → Check now** and wait for the prompt. Choose **Install now**, then reopen from Start after Setup finishes. Versions 1.1 and 1.2 install a verified update on exit with automatic updates enabled. Version 1.0 needs Setup once.
-
-The Windows installer does not have a trusted publisher certificate. Windows may warn or block installation. Keep Windows security enabled. Only the installer is needed for a new installation.
+Choose **Updates → Check now**. When the download is ready, close Gear Checklist, wait for Setup to finish and reopen it from Start. For a new installation use the installer only. Windows may warn because Setup lacks a Windows publisher certificate. Keep security protections enabled.
