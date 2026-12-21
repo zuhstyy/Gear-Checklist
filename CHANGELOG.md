@@ -1,16 +1,11 @@
-# Gear Checklist 1.2
+# Gear Checklist 1.3
 
-[Get the Windows installer](https://github.com/zuhstyy/Gear-Checklist/releases/download/v1.2/Gear-Checklist-1.2-Setup.exe) for Windows 10 or 11 x64.
+[Download Setup for Windows x64](https://github.com/zuhstyy/Gear-Checklist/releases/download/v1.3/Gear-Checklist-1.3-Setup.exe)
 
-**Already using 1.1?** Leave automatic updates enabled. Open the app while online, wait for **Update ready**, then close it. Give Setup a moment before reopening from Start. For an immediate check, select **Updates → Check now**. Your characters and gear progress carry over.
+- Keep the crown at a consistent size when changing window widths. Windows shortcuts and the title bar now use a matching crown.
+- Compare gear with green increases and rose decreases. Plus and minus signs show the direction of each change independently of colour.
+- For future releases, a prompt appears after a verified download. Choose **Install now** or **Install on exit**, then reopen from Start.
 
-**Using 1.0 or installing for the first time?** Close older copies and run Setup once. Windows may show an unknown publisher warning because the installer lacks a trusted publisher certificate. Leave Windows security enabled.
+**Already on 1.1 or 1.2?** Automatic updates are on by default. Check **Updates → Check now** while online. Wait for **Update ready**, close Gear Checklist and let Setup finish before reopening. These versions use their existing notification when upgrading to 1.3. Profiles carry over.
 
-## Changes
-
-- A gold thorn crown, garnet accents and a dark title bar on supported Windows versions.
-- A window sized to fit your desktop, with standard Windows resizing and snap controls.
-- Independent scrolling for gear, item details and the character preview on wider screens.
-- The model refreshes after resizing. Save status now appears in the footer.
-
-Only the installer is needed for a manual installation. The app uses Gear-Checklist-update.txt to authenticate updates. GitHub's source archives contain documentation.
+For 1.0 or a fresh install, close the app and run Setup once. The installer lacks a Windows publisher certificate. Windows may show a warning. Keep Windows security enabled. The update record is for the app, and GitHub’s source archives contain documentation.
